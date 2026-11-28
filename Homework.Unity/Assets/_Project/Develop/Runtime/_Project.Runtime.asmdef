@@ -3,7 +3,8 @@
     "rootNamespace": "_Project.Develop.Runtime",
     "references": [
         "GUID:54220814dadcc2e4e84d8ba5bbcbd37e",
-        "GUID:e900a749f5cab2340bba11907a936376"
+        "GUID:e900a749f5cab2340bba11907a936376",
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
