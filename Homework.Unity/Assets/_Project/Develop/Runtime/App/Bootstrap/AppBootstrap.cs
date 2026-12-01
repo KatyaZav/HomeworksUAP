@@ -11,7 +11,7 @@ namespace Assets._Project.Develop.Runtime.App.Bootstrap
         public void Start()
         {
             SetupApp();
-            Debug.Log("Приложение запущено");
+            Debug.Log("App is opened");
         }
 
         private void SetupApp()
