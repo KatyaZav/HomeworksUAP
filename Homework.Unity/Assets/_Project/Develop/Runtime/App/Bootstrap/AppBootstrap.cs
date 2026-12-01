@@ -1,19 +1,23 @@
+using System;
 using UnityEngine;
+using VContainer.Unity;
 
-namespace _Project.Develop.Runtime
+namespace Assets._Project.Develop.Runtime.App.Bootstrap
 {
-    public class AppBootstrap : MonoBehaviour
+    public sealed class AppBootstrap : IStartable
     {
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
-        void Start()
+        private const int TARGET_FRAME_RATE = 60;
+
+        public void Start()
         {
-        
+            SetupApp();
+            Debug.Log("Приложение запущено");
         }
 
-        // Update is called once per frame
-        void Update()
+        private void SetupApp()
         {
-        
+            Application.targetFrameRate = TARGET_FRAME_RATE;
+            QualitySettings.vSyncCount = 0;
         }
     }
 }
