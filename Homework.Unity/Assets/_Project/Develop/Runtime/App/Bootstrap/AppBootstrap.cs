@@ -1,3 +1,4 @@
+using Assets._Project.Develop.Runtime.App.Navigation;
 using System;
 using UnityEngine;
 using VContainer.Unity;
@@ -8,10 +9,18 @@ namespace Assets._Project.Develop.Runtime.App.Bootstrap
     {
         private const int TARGET_FRAME_RATE = 60;
 
+        private readonly GameNavigation _navigation;
+
+        public AppBootstrap(GameNavigation navigation)
+        {
+            _navigation = navigation;
+        }
+
         public void Start()
         {
             SetupApp();
-            Debug.Log("App is opened");
+
+            _navigation.OpenMainMenu();
         }
 
         private void SetupApp()

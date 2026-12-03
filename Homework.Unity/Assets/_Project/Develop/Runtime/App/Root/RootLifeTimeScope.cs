@@ -1,18 +1,16 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using Assets._Project.Develop.Runtime.App.Navigation;
+using Assets._Project.Develop.Runtime.Infrastructure.SceneManagement;
 using VContainer;
 using VContainer.Unity;
 
-namespace _Project.Develop.Runtime.Assets._Project.Develop.Runtime.App.Root
+namespace Assets._Project.Develop.Runtime.App.Root
 {
     public class RootLifeTimeScope : LifetimeScope
     {
         protected override void Configure(IContainerBuilder builder)
         {
-            
+            builder.Register<ISceneLoader, BuildInSceneLoader>(Lifetime.Singleton);
+            builder.Register<GameNavigation>(Lifetime.Singleton);
         }
     }
 }
