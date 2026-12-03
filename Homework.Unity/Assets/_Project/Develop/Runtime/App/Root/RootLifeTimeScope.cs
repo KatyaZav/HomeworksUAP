@@ -1,5 +1,11 @@
-﻿using Assets._Project.Develop.Runtime.App.Navigation;
+﻿using _Project.Develop.Runtime.App.Navigation;
+using _Project.Develop.Runtime.Infrastructure.ConfigsService;
+using _Project.Develop.Runtime.Infrastructure.ConfigsService.ConfigLoader;
+using _Project.Develop.Runtime.Meta.Features.Economy;
+using Assets._Project.Develop.Runtime.App.Navigation;
 using Assets._Project.Develop.Runtime.Infrastructure.SceneManagement;
+using System;
+using System.Collections.Generic;
 using VContainer;
 using VContainer.Unity;
 
@@ -9,8 +15,44 @@ namespace Assets._Project.Develop.Runtime.App.Root
     {
         protected override void Configure(IContainerBuilder builder)
         {
-            builder.Register<ISceneLoader, BuildInSceneLoader>(Lifetime.Singleton);
+            InstallSceneLoading(builder);
+            InstallNavigation(builder);
+            InstallConfigs(builder);
+            InstallMeta(builder);
+            //InstallApplicationStatus(builder);
+        }
+
+        private void InstallApplicationStatus(IContainerBuilder builder)
+        {
+            throw new NotImplementedException();
+
+        }
+
+        private void InstallMeta(IContainerBuilder builder)
+        {
+            builder.Register<WalletService>(Lifetime.Singleton);
+        }
+
+        private void InstallConfigs(IContainerBuilder builder)
+        {
+            builder.Register<ConfigsProviderService>(Lifetime.Singleton);
+
+            builder.Register<IConfigLoader, ResourcesConfigLoader>(Lifetime.Singleton)
+                .WithParameter<IReadOnlyDictionary<Type, string>>(
+                new Dictionary<Type, string>
+                {
+                    [typeof(GameNavigationConfig)] = "Configs/GameNavigationConfig",
+                });
+        }
+
+        private void InstallNavigation(IContainerBuilder builder)
+        {
             builder.Register<GameNavigation>(Lifetime.Singleton);
+        }
+
+        private void InstallSceneLoading(IContainerBuilder builder)
+        {
+            builder.Register<ISceneLoader, BuildInSceneLoader>(Lifetime.Singleton);
         }
     }
 }
