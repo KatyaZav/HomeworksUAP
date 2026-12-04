@@ -3,7 +3,9 @@ using _Project.Develop.Runtime.Infrastructure.ConfigsService;
 using _Project.Develop.Runtime.Infrastructure.ConfigsService.ConfigLoader;
 using _Project.Develop.Runtime.Meta.Features.Economy;
 using Assets._Project.Develop.Runtime.App.Navigation;
+using Assets._Project.Develop.Runtime.Infrastructure.ApplicationStatus;
 using Assets._Project.Develop.Runtime.Infrastructure.SceneManagement;
+using Assets._Project.Develop.Runtime.Meta.Features.Progress;
 using System;
 using System.Collections.Generic;
 using VContainer;
@@ -19,18 +21,20 @@ namespace Assets._Project.Develop.Runtime.App.Root
             InstallNavigation(builder);
             InstallConfigs(builder);
             InstallMeta(builder);
-            //InstallApplicationStatus(builder);
+            InstallApplicationStatus(builder);
         }
 
         private void InstallApplicationStatus(IContainerBuilder builder)
         {
-            throw new NotImplementedException();
-
+            builder.RegisterComponentOnNewGameObject<ApplicationLifeCycleNotifier>(Lifetime.Singleton)
+                .DontDestroyOnLoad()
+                .As<IApplicationLifeCycleListener>();
         }
 
         private void InstallMeta(IContainerBuilder builder)
         {
             builder.Register<WalletService>(Lifetime.Singleton);
+            builder.Register<PlayerProgressService>(Lifetime.Singleton);
         }
 
         private void InstallConfigs(IContainerBuilder builder)
