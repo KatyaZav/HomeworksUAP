@@ -1,0 +1,19 @@
+{
+    "name": "_Project.Input",
+    "rootNamespace": "",
+    "references": [
+        "_Project.Utils",
+        "VContainer",
+        "_Project.Infrastructure",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

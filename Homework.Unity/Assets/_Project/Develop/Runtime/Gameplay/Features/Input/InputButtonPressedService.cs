@@ -1,19 +1,18 @@
 using UnityEngine;
+using VContainer.Unity;
+using UnityEngine.InputSystem;
+using System;
 
-namespace _Project.Develop.Runtime
+namespace Assets._Project.Develop.Runtime.Gameplay.Features.Input
 {
-    public class InputButtonPressedService : MonoBehaviour
+    public class InputButtonPressedService : ITickable
     {
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
-        void Start()
-        {
-        
-        }
+        public event Action<Key> KeyPressed;
 
-        // Update is called once per frame
-        void Update()
+        public void Tick()
         {
-        
+            if (Keyboard.current == null) return;
+
         }
     }
 }
