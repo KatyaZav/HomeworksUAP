@@ -30,6 +30,14 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
             _currentMole.Died += OnDied;
         }
 
+        public void Touch(int damage)
+        {
+            if (_currentMole == null)
+                return;
+
+            _currentMole.Touch(damage);
+        }
+
         private void OnDied()
         {
             RemoveMole();

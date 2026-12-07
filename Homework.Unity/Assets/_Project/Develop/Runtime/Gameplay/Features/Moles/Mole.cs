@@ -33,7 +33,7 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Moles
             _timer.StopTimer();
         }
 
-        public void Touched(int health)
+        public void Touch(int health)
             => _health.Remove(health);
 
         public void Activate()

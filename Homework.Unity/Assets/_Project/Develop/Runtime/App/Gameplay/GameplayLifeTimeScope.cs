@@ -1,4 +1,5 @@
-﻿using VContainer;
+﻿using Assets._Project.Develop.Runtime.Gameplay.Features.Holes;
+using VContainer;
 using VContainer.Unity;
 
 namespace _Project.Develop.Runtime.Assets._Project.Develop.Runtime.App.Gameplay
@@ -7,7 +8,7 @@ namespace _Project.Develop.Runtime.Assets._Project.Develop.Runtime.App.Gameplay
     {
         protected override void Configure(IContainerBuilder builder)
         {
-            
+            builder.Register<HolesHolder>(Lifetime.Singleton);
         }
     }
 }
