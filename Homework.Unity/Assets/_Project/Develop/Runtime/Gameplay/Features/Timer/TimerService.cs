@@ -1,31 +1,41 @@
+using Assets._Project.Develop.Runtime.Utils;
 using System;
 using System.Collections;
 using UnityEngine;
 
 namespace Assets._Project.Develop.Runtime.Gameplay.Features.Timer
 {
-    public class TimerService 
+    public class TimerService : IDisposable
     {
         public event Action Finished;
 
-        private MonoBehaviour _root;
+        private ICoroutinePerformer _performer;
         private int _time;
 
         private Coroutine _coroutine;
 
-        public TimerService(MonoBehaviour root, int time)
+        public TimerService(ICoroutinePerformer root)
         {
-            _root = root;
-            _time = time;
+            _performer = root;
         }
 
-        public void StartTimer()
-            => _coroutine = _root.StartCoroutine(Timer());
+        public void Dispose()
+        {
+            Stop();
+        }
 
-        public void StopTimer()
+        public void Start()
+        {
+            if (_time == 0)
+                throw new System.ArgumentException("Not set time to timer");
+
+            _coroutine = _performer.StartPerform(Timer());
+        }
+
+        public void Stop()
         {
             if (_coroutine != null)
-                _root.StopCoroutine(_coroutine);
+                _performer.StopPerform(_coroutine);
         }
 
         public void SetTime(int time) => _time = time;

@@ -1,5 +1,6 @@
 using Assets._Project.Develop.Runtime.Gameplay.Features.Moles;
 using System;
+using UnityEngine;
 
 namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
 {
@@ -14,7 +15,7 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
         }
 
         public int Index { get; private set; }
-        public bool isEmpty => _currentMole != null;
+        public bool isEmpty => _currentMole == null;
 
         public void Dispose()
         {
@@ -22,12 +23,14 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
             RemoveMole();
         }
 
-        public void Add(Mole mole)
+        public void AddMole(Mole mole)
         {
             _currentMole = mole;
 
             _currentMole.Disappear += OnDisappear;
             _currentMole.Died += OnDied;
+
+            Debug.Log($"Mole showed in {Index}");
         }
 
         public void Touch(int damage)
@@ -48,6 +51,9 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
         {
             UnSubscribe();
             RemoveMole();
+
+
+            Debug.Log($"Mole disapear in {Index}");
         }
 
         private void RemoveMole()

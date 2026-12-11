@@ -6,6 +6,7 @@ using Assets._Project.Develop.Runtime.App.Navigation;
 using Assets._Project.Develop.Runtime.Infrastructure.ApplicationStatus;
 using Assets._Project.Develop.Runtime.Infrastructure.SceneManagement;
 using Assets._Project.Develop.Runtime.Meta.Features.Progress;
+using Assets._Project.Develop.Runtime.Utils;
 using System;
 using System.Collections.Generic;
 using VContainer;
@@ -22,6 +23,14 @@ namespace Assets._Project.Develop.Runtime.App.Root
             InstallConfigs(builder);
             InstallMeta(builder);
             InstallApplicationStatus(builder);
+            InstallCoroutinePerformer(builder);
+        }
+
+        private void InstallCoroutinePerformer(IContainerBuilder builder)
+        {
+            builder.RegisterComponentOnNewGameObject<CoroutinePerformer>(Lifetime.Singleton)
+                .DontDestroyOnLoad()
+                .As<ICoroutinePerformer>();
         }
 
         private void InstallApplicationStatus(IContainerBuilder builder)

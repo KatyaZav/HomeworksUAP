@@ -30,7 +30,7 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Moles
             _health.Died -= OnDied;
             _timer.Finished -= OnDisappear;
 
-            _timer.StopTimer();
+            _timer.Stop();
         }
 
         public void Touch(int health)
@@ -38,12 +38,12 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Moles
 
         public void Activate()
         {
-            _timer.StartTimer();
+            _timer.Start();
         }
 
         private void Destroy()
         {
-            _timer.StopTimer();
+            _timer.Stop();
         }
 
         private void OnDied()

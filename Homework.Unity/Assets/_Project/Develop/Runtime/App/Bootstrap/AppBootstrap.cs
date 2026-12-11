@@ -25,7 +25,7 @@ namespace Assets._Project.Develop.Runtime.App.Bootstrap
 
             _configsProviderService.Load();
 
-            _navigation.OpenMainMenu();
+            _navigation.OpenGameplay();
         }
 
         private void SetupApp()

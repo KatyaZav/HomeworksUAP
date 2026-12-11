@@ -1,14 +1,25 @@
-﻿using System.Collections.Generic;
+﻿using Assets._Project.Develop.Runtime.Gameplay.Features.Moles;
+using System.Collections.Generic;
 
 namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
 {
     public class HolesHolder
     {
-        public readonly List<Hole> _holes;
+        private readonly List<Hole> _holes;
 
         public HolesHolder(List<Hole> holes)
         {
             _holes = holes;
+        }
+
+        public IReadOnlyList<Hole> Holes => _holes;
+
+        public void AddMoleTo(int index, Mole mole)
+        {
+            if (index < 0 || index >= _holes.Count)
+                return;
+
+            _holes[index].AddMole(mole);
         }
 
         public void TouchedHoleWithID(int id, int damage)
