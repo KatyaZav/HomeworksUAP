@@ -6,7 +6,6 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
 {
     public class Hole : IDisposable
     {
-
         private Mole _currentMole;
 
         public Hole(int index)
@@ -14,7 +13,7 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
             Index = index;
         }
 
-        public int Index { get; private set; }
+        public int Index { get; }
         public bool isEmpty => _currentMole == null;
 
         public void Dispose()
@@ -36,7 +35,10 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
         public void Touch(int damage)
         {
             if (_currentMole == null)
+            {
+                Debug.Log($"Hole {Index} empty");
                 return;
+            }
 
             _currentMole.Touch(damage);
         }
@@ -45,6 +47,8 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
         {
             RemoveMole();
             UnSubscribe();
+
+            UnityEngine.Debug.Log($"BAM MOLE IN {Index}");
         }
 
         private void OnDisappear()

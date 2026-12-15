@@ -8,7 +8,7 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Health
         public event Action Died;
 
         private ReactiveVariable<int> _health;
-        private bool _died;
+        private bool _died = false;
 
         public HealthService(ReactiveVariable<int> health)
         {
@@ -29,7 +29,7 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Health
                 _health.Value -= health;
             else 
                 _health.Value = 0;
-            
+
             if (Health.Value == 0)
             {
                 _died = true;

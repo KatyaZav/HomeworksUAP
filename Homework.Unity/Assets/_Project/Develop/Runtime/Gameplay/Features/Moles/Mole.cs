@@ -2,7 +2,6 @@ using _Project.Develop.Runtime.Utils.Reactive;
 using Assets._Project.Develop.Runtime.Gameplay.Features.Health;
 using Assets._Project.Develop.Runtime.Gameplay.Features.Timer;
 using System;
-using UnityEngine;
 
 namespace Assets._Project.Develop.Runtime.Gameplay.Features.Moles
 {

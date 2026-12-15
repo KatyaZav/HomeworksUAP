@@ -1,11 +1,10 @@
 ﻿using Assets._Project.Develop.Runtime.Gameplay.Features.Holes;
 using Assets._Project.Develop.Runtime.Gameplay.Features.Moles;
 using Assets._Project.Develop.Runtime.Gameplay.Features.Timer;
-using NUnit.Framework;
-using System;
 using System.Collections.Generic;
 using VContainer;
 using VContainer.Unity;
+using Assets._Project.Develop.Runtime.Gameplay.Features.Input;
 
 namespace _Project.Develop.Runtime.Assets._Project.Develop.Runtime.App.Gameplay
 {
@@ -20,6 +19,9 @@ namespace _Project.Develop.Runtime.Assets._Project.Develop.Runtime.App.Gameplay
             builder.RegisterEntryPoint<GameplayBootstrap>();
 
             InitializeHolesSystems(builder);
+
+            builder.Register<InputButtonPressedService>(Lifetime.Singleton);
+            builder.Register<TouchingSystem>(Lifetime.Singleton);
         }
 
         private void InitializeHolesSystems(IContainerBuilder builder)
