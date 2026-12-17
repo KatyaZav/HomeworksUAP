@@ -435,6 +435,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -445,6 +449,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
   m_PrefabInstance: {fileID: 189586002}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &353532563 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 189586002}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
 --- !u!1001 &415487472
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -497,6 +512,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -517,7 +536,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5186721447443041638, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
       propertyPath: m_Name
-      value: Hole (6)
+      value: Hole 2
       objectReference: {fileID: 0}
     - target: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
       propertyPath: m_LocalPosition.x
@@ -558,6 +577,10 @@ PrefabInstance:
     - target: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1345,7 +1368,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5186721447443041638, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
       propertyPath: m_Name
-      value: Hole (7)
+      value: Hole 1
       objectReference: {fileID: 0}
     - target: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1387,6 +1410,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1397,6 +1424,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
   m_PrefabInstance: {fileID: 1289303289}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1289303291 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 1289303289}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
 --- !u!4 &1339303984 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
@@ -1434,7 +1472,8 @@ MonoBehaviour:
   parentReference:
     TypeName: 
   autoRun: 1
-  autoInjectGameObjects: []
+  autoInjectGameObjects:
+  - {fileID: 1598914625}
 --- !u!4 &1372516496
 Transform:
   m_ObjectHideFlags: 0
@@ -1596,6 +1635,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1598914626}
+  - component: {fileID: 1598914627}
   m_Layer: 0
   m_Name: Holes
   m_TagString: Untagged
@@ -1627,6 +1667,28 @@ Transform:
   - {fileID: 1988840116}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1598914627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598914625}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 348d6194d9b803640a32b0137e1a9f46, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.HolesViewHolder
+  _views:
+  - {fileID: 1995632361}
+  - {fileID: 1915247940}
+  - {fileID: 2057775336}
+  - {fileID: 2105951590}
+  - {fileID: 1621831941}
+  - {fileID: 1289303291}
+  - {fileID: 353532563}
+  - {fileID: 1944875928}
+  - {fileID: 1988840117}
 --- !u!1001 &1621831939
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1679,6 +1741,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 7
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1689,6 +1755,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
   m_PrefabInstance: {fileID: 1621831939}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1621831941 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 1621831939}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
 --- !u!1 &1658909740
 GameObject:
   m_ObjectHideFlags: 0
@@ -2126,6 +2203,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 4
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2136,6 +2217,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
   m_PrefabInstance: {fileID: 1884003907}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1915247940 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 415487472}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
 --- !u!1001 &1944875926
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2188,6 +2280,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2198,6 +2294,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
   m_PrefabInstance: {fileID: 1944875926}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1944875928 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 1944875926}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
 --- !u!1 &1986784527
 GameObject:
   m_ObjectHideFlags: 0
@@ -2345,7 +2452,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5186721447443041638, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
       propertyPath: m_Name
-      value: Hole (8)
+      value: Hole 3
       objectReference: {fileID: 0}
     - target: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2387,6 +2494,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2397,6 +2508,50 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
   m_PrefabInstance: {fileID: 1988840115}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1988840117 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 1988840115}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
+--- !u!114 &1995632361 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 8679990120094183917}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
+--- !u!114 &2057775336 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 490226770}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
+--- !u!114 &2105951590 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+  m_PrefabInstance: {fileID: 1884003907}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6393733e2d8206142894a7623c69ab55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: _Project.Runtime::Assets._Project.Develop.Runtime.Gameplay.Features.Holes.HoleView
 --- !u!1001 &8679990120094183917
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2448,6 +2603,10 @@ PrefabInstance:
     - target: {fileID: 6609001813412553952, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8071045268239589992, guid: 6fd99b936bacf5849b0f0585ea9b7896, type: 3}
+      propertyPath: _index
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

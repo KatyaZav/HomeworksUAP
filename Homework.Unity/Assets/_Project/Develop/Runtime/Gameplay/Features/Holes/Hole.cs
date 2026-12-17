@@ -6,6 +6,8 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
 {
     public class Hole : IDisposable
     {
+        public event Action<int> DeletedMole;
+
         private Mole _currentMole;
 
         public Hole(int index)
@@ -56,7 +58,6 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
             UnSubscribe();
             RemoveMole();
 
-
             Debug.Log($"Mole disapear in {Index}");
         }
 
@@ -67,6 +68,8 @@ namespace Assets._Project.Develop.Runtime.Gameplay.Features.Holes
 
             _currentMole.Dispose();
             _currentMole = null;
+
+            DeletedMole?.Invoke(Index);
         }
 
         private void UnSubscribe()
